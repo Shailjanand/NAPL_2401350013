@@ -1,0 +1,4 @@
+.vscode
+.clj-kondo
+.lsp
+*.db
